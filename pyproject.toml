@@ -1,14 +1,14 @@
 [project]
-name = "ComfyUI-QFXPBRGenerator"
+name = "ComfyUI-QFX-PBRGenerator"
 description = "Generates PBR textures"
 version = "1.0.0"
 license = { file = "LICENSE" }
 
 [project.urls]
-Repository = "https://github.com/qornflex/ComfyUI-PBRGenerator"
+Repository = "https://github.com/qornflex/ComfyUI-QFX-PBRGenerator"
 # Used by Comfy Registry https://comfyregistry.org
 
 [tool.comfy]
 PublisherId = "qornflex"
-DisplayName = "ComfyUI-QFXPBRGenerator"
+DisplayName = "ComfyUI-QFX-PBRGenerator"
 Icon = ""

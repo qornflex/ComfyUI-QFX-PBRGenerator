@@ -1,4 +1,4 @@
-# ComfyUI-PBRGenerator
+# ComfyUI-QFX-PBRGenerator
 
 A custom node suite for **ComfyUI** that allows you to generate a full suite of **PBR (Physically Based Rendering)** texture maps from a single source image. 
 
@@ -23,7 +23,7 @@ A custom node suite for **ComfyUI** that allows you to generate a full suite of 
  
 2. Clone this repository:
    ```   
-   git clone https://github.com/qornflex/ComfyUI-PBRGenerator
+   git clone https://github.com/qornflex/ComfyUI-QFX-PBRGenerator
    ```
 
 3. Install dependencies:
@@ -32,13 +32,13 @@ A custom node suite for **ComfyUI** that allows you to generate a full suite of 
    ```
    cd ComfyUI
    .venv\Scripts\activate
-   pip install -r .\custom_nodes\ComfyUI-PBRGenerator\requirements.txt
+   pip install -r .\custom_nodes\ComfyUI-QFX-PBRGenerator\requirements.txt
    ```
 
    Using Windows Portable Version:
    ```
    cd ComfyUI
-   .\python_embeded\python.exe -m pip install -r .\ComfyUI\custom_nodes\ComfyUI-PBRGenerator\requirements.txt
+   .\python_embeded\python.exe -m pip install -r .\ComfyUI\custom_nodes\ComfyUI-QFX-PBRGenerator\requirements.txt
    ```
 
 4. Restart ComfyUI.
